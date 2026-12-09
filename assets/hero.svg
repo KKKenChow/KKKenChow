@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none" role="img" aria-labelledby="heroTitle heroDesc">
   <title id="heroTitle">KKKenChow — Indie Developer</title>
-  <desc id="heroDesc">A neon terminal card introducing KKKenChow, an indie developer focused on AI agents, full-stack products and fun ideas.</desc>
+  <desc id="heroDesc">A light terminal card introducing KKKenChow, an indie developer focused on AI agents, full-stack products and fun ideas.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#0b1224"/>
-      <stop offset="1" stop-color="#0a0f1e"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fa"/>
     </linearGradient>
 
     <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.5" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#e879f9"/>
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#c026d3"/>
       <animate attributeName="x1" values="0;0.1;0" dur="12s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="1;1.1;1" dur="12s" repeatCount="indefinite"/>
     </linearGradient>
 
     <linearGradient id="topLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#22d3ee" stop-opacity="0.9"/>
-      <stop offset="0.55" stop-color="#818cf8" stop-opacity="0.9"/>
-      <stop offset="0.85" stop-color="#e879f9" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#e879f9" stop-opacity="0"/>
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#06b6d4" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#6366f1" stop-opacity="0.9"/>
+      <stop offset="0.85" stop-color="#d946ef" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#d946ef" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="shine" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.9"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
@@ -37,7 +37,7 @@
     </radialGradient>
 
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.15" fill="#334155" opacity="0.55"/>
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#d0d7de" opacity="0.7"/>
     </pattern>
 
     <clipPath id="cardClip">
@@ -91,78 +91,77 @@
     <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg)"/>
 
     <ellipse class="drift1" cx="220" cy="80" rx="260" ry="170" fill="#22d3ee" opacity="0.10" filter="url(#blur60)"/>
-    <ellipse class="drift2" cx="1010" cy="280" rx="300" ry="190" fill="#a855f7" opacity="0.10" filter="url(#blur60)"/>
+    <ellipse class="drift2" cx="1010" cy="280" rx="300" ry="190" fill="#a78bfa" opacity="0.10" filter="url(#blur60)"/>
 
     <rect x="1" y="1" width="1198" height="338" fill="url(#dots)" mask="url(#dotMask)"/>
 
     <rect x="1" y="1" width="1198" height="2" fill="url(#topLine)" opacity="0.9"/>
     <rect class="sweep" x="-180" y="1" width="180" height="2" fill="url(#shine)" opacity="0.8"/>
 
-    <rect x="1" y="1" width="1198" height="338" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
-    <rect x="1.75" y="1.75" width="1196.5" height="336.5" rx="18.5" fill="none" stroke="#334155" stroke-opacity="0.35" stroke-width="1"/>
+    <rect x="1" y="1" width="1198" height="338" rx="20" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
 
     <g class="sans">
-      <circle class="pulse" cx="52" cy="57" r="3" fill="#22d3ee"/>
-      <text x="64" y="62" class="mono" fill="#64748b" font-size="13" letter-spacing="1">~/kkkenchow</text>
+      <circle class="pulse" cx="52" cy="57" r="3" fill="#0891b2"/>
+      <text x="64" y="62" class="mono" fill="#6e7781" font-size="13" letter-spacing="1">~/kkkenchow</text>
 
       <text x="64" y="142" fill="url(#nameGrad)" font-size="64" font-weight="700" letter-spacing="0.5">KKKenChow</text>
-      <text x="66" y="182" fill="#e2e8f0" font-size="20" font-weight="600" letter-spacing="4">INDIE DEVELOPER</text>
-      <text x="66" y="210" class="mono" fill="#94a3b8" font-size="13" letter-spacing="0.4">AI Agents · Full-stack · Fun Products</text>
+      <text x="66" y="182" fill="#1f2328" font-size="20" font-weight="600" letter-spacing="4">INDIE DEVELOPER</text>
+      <text x="66" y="210" class="mono" fill="#6e7781" font-size="11" letter-spacing="1.6">关注 / FOCUS</text>
 
       <g font-size="12">
-        <rect x="64" y="232" width="92" height="26" rx="13" fill="#0f172a" stroke="#1e293b"/>
-        <text x="110" y="249" text-anchor="middle" fill="#cbd5e1">AI Agents</text>
+        <rect x="64" y="232" width="92" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de"/>
+        <text x="110" y="249" text-anchor="middle" fill="#1f2328">AI Agents</text>
 
-        <rect x="168" y="232" width="100" height="26" rx="13" fill="#0f172a" stroke="#1e293b"/>
-        <text x="218" y="249" text-anchor="middle" fill="#cbd5e1">Full-stack</text>
+        <rect x="168" y="232" width="100" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de"/>
+        <text x="218" y="249" text-anchor="middle" fill="#1f2328">Full-stack</text>
 
-        <rect x="280" y="232" width="118" height="26" rx="13" fill="#0f172a" stroke="#1e293b"/>
-        <text x="339" y="249" text-anchor="middle" fill="#cbd5e1">Fun Products</text>
+        <rect x="280" y="232" width="118" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de"/>
+        <text x="339" y="249" text-anchor="middle" fill="#1f2328">Fun Products</text>
       </g>
     </g>
 
     <g transform="translate(64, 296)">
-      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#64748b" transform="scale(0.6)"/>
-      <text x="22" y="15" class="mono" fill="#64748b" font-size="12.5" letter-spacing="0.3">github.com/KKKenChow</text>
+      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#6e7781" transform="scale(0.6)"/>
+      <text x="22" y="15" class="mono" fill="#6e7781" font-size="12.5" letter-spacing="0.3">github.com/KKKenChow</text>
     </g>
 
     <g class="float">
-      <rect x="690" y="52" width="446" height="238" rx="14" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="3" filter="url(#blur8)"/>
-      <rect x="690" y="52" width="446" height="238" rx="14" fill="#080c17" fill-opacity="0.92" stroke="#1e293b"/>
-      <line x1="690" y1="88" x2="1136" y2="88" stroke="#1e293b"/>
+      <rect x="690" y="52" width="446" height="238" rx="14" fill="none" stroke="#0891b2" stroke-opacity="0.12" stroke-width="3" filter="url(#blur8)"/>
+      <rect x="690" y="52" width="446" height="238" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+      <line x1="690" y1="88" x2="1136" y2="88" stroke="#d0d7de"/>
 
       <circle cx="708" cy="70" r="5" fill="#ff5f56"/>
       <circle cx="726" cy="70" r="5" fill="#ffbd2e"/>
       <circle cx="744" cy="70" r="5" fill="#27c93f"/>
-      <text x="770" y="74" class="mono" fill="#64748b" font-size="12">ken@github: ~</text>
+      <text x="770" y="74" class="mono" fill="#6e7781" font-size="12">ken@github: ~</text>
 
       <g class="mono" font-size="14">
         <g class="line l1">
-          <text x="714" y="120" fill="#22d3ee">$</text>
-          <text x="730" y="120" fill="#e2e8f0">whoami</text>
+          <text x="714" y="120" fill="#0891b2">$</text>
+          <text x="730" y="120" fill="#1f2328">whoami</text>
         </g>
         <g class="line l2">
-          <text x="714" y="148" fill="#64748b">&gt;</text>
-          <text x="730" y="148" fill="#94a3b8">ken — indie developer</text>
+          <text x="714" y="148" fill="#6e7781">&gt;</text>
+          <text x="730" y="148" fill="#57606a">ken — indie developer</text>
         </g>
         <g class="line l3">
-          <text x="714" y="176" fill="#22d3ee">$</text>
-          <text x="730" y="176" fill="#e2e8f0">cat focus.txt</text>
+          <text x="714" y="176" fill="#0891b2">$</text>
+          <text x="730" y="176" fill="#1f2328">cat focus.txt</text>
         </g>
         <g class="line l4">
-          <text x="714" y="204" fill="#64748b">&gt;</text>
-          <text x="730" y="204" fill="#94a3b8">AI agents · full-stack · fun products</text>
+          <text x="714" y="204" fill="#6e7781">&gt;</text>
+          <text x="730" y="204" fill="#57606a">AI agents · full-stack · fun products</text>
         </g>
         <g class="line l5">
-          <text x="714" y="232" fill="#22d3ee">$</text>
-          <text x="730" y="232" fill="#e2e8f0">./status.sh</text>
+          <text x="714" y="232" fill="#0891b2">$</text>
+          <text x="730" y="232" fill="#1f2328">./status.sh</text>
         </g>
         <g class="line l6">
-          <text x="714" y="260" fill="#64748b">&gt;</text>
-          <text x="730" y="260" fill="#a78bfa">building something cool...</text>
+          <text x="714" y="260" fill="#6e7781">&gt;</text>
+          <text x="730" y="260" fill="#7c3aed">building something cool...</text>
         </g>
       </g>
-      <rect class="cursor" x="948" y="246" width="8" height="16" rx="2" fill="#22d3ee"/>
+      <rect class="cursor" x="948" y="246" width="8" height="16" rx="2" fill="#0891b2"/>
     </g>
   </g>
 </svg>
